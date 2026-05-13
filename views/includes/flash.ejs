@@ -1,0 +1,27 @@
+<!-- if the below if condition is not added then the alert will be continously displayed because
+createRouteMsg is a empty array , if at all a listing is created then the flash message is passed
+only then alert is created -->
+<%if(createRouteMsg && createRouteMsg.length){%>
+<div class="alert alert-success alert-dismissible fade show col-6 offset-3" role="alert">
+    <%=createRouteMsg%>
+    <button
+        type="button"
+        class="btn-close"
+        data-bs-dismiss="alert"
+        aria-label="Close">
+    </button>
+
+</div>
+<%}%>
+<%if(DeleteMsg && DeleteMsg.length){%>
+<div class="alert alert-danger alert-dismissible fade show col-6 offset-3" role="alert">
+    <%=DeleteMsg%>
+    <button
+        type="button"
+        class="btn-close"
+        data-bs-dismiss="alert"
+        aria-label="Close">
+    </button>
+
+</div>
+<%}%>
